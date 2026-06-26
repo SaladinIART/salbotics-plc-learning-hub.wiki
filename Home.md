@@ -14,10 +14,10 @@ Mission: one portable place where beginners, technicians, and recruiters can see
 
 ## Start Here
 
-1. [[Windows Download And Launch]]
-2. [[Learning Roadmap]]
-3. [[Phase 3 Analytics]]
-4. [[Security And Safety Boundary]]
+1. [Windows Download And Launch](Windows-Download-And-Launch.md)
+2. [Learning Roadmap](Learning-Roadmap.md)
+3. [Phase 3 Analytics](Phase-3-Analytics.md)
+4. [Security And Safety Boundary](Security-And-Safety-Boundary.md)
 
 ## What The Project Teaches
 
